@@ -2,7 +2,7 @@
 
 A small 2D arcade game built with Python and `pygame`,
 
-PNGs were drawn by hand by my younger brother, Sirojiddin.
+PNGs were drawn by hand by my younger brother.
 
 
 ## Requirements
